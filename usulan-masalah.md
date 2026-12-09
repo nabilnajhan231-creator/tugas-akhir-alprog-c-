@@ -34,4 +34,8 @@ Program terminal berbahasa C ini bertujuan untuk menghitung jumlah asupan kalori
 
 ## **8.SEARCHING**
 - Menggunakan algoritma Linear Search untuk menelusuri data pada array riwayat dari indeks awal hingga jumlah hari tercatat.
+<<<<<<< HEAD
 - Menyediakan dua jenis pencarian: berdasarkan status (KURANG, PAS, atau LEBIH) untuk menampilkan seluruh hari yang cocok dengan status tersebut, dan berdasarkan nomor hari (1 hingga jumlah hari tercatat) untuk menampilkan detail catatan kalori pada hari tertentu.
+=======
+- Menyediakan dua jenis pencarian: berdasarkan status (KURANG, PAS, atau LEBIH) untuk menampilkan seluruh hari yang cocok dengan status tersebut, dan berdasarkan nomor hari (1 hingga jumlah hari tercatat) untuk menampilkan detail catatan kalori pada hari tertentu.
+>>>>>>> 1d15a9ad59abd30c27343668cccda66651a0b853
